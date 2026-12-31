@@ -5,10 +5,8 @@ Super Script makes Windows usable.
 
 **FEATURES:**
 
->Install Windows 11 IoT Enterprise LTSC, which comes without Copilot, bloatware and ads out of the box.
+>Install Windows 11 IoT Enterprise LTSC.
 
 >Install apps and drivers.
 
 >Tweaks like disabling sleep, visual effects, cleanup task bar and start menu.
-
->Full SSD backup and restore guides.
